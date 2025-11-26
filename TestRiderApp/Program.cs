@@ -1,3 +1,8 @@
 ﻿// See https://aka.ms/new-console-template for more information
 
-Console.WriteLine("Hello, World!");
+static int Math(int a, int b)
+{
+    return a + b;
+}
+
+Console.WriteLine(Math(1, 2));
