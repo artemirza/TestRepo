@@ -6,3 +6,5 @@ static int Math(int a, int b)
 }
 
 Console.WriteLine(Math(1, 2));
+
+Console.WriteLine("Hello World!");
